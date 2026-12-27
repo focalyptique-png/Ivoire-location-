@@ -1,0 +1,6 @@
+{
+  "name": "IVOIRE LOCATION",
+  "description": "Plateforme de location immobilière, de résidences meublées et de véhicules vérifiés en Côte d'Ivoire. Le logement et la mobilité à portée de main.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

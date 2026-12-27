@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ivoire-green: #0B3D2E;
+  --color-ivoire-green-deep: #072B20;
+  --color-ivoire-green-soft: #14523E;
+  --color-ivoire-orange: #EA580C;
+  --color-ivoire-orange-hover: #C2410C;
+  --color-ivoire-canvas: #F7F8F7;
+  --color-ivoire-ink: #111C18;
+  --color-ivoire-muted: #52635B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: var(--color-ivoire-ink);
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ivoire-orange);
+    outline-offset: 2px;
+  }
+}
+
+.balance-text {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
